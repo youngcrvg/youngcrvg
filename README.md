@@ -1,6 +1,6 @@
 # Oi, sou o Guilherme Paiva 👋
 
-Programo em Java com Spring e em C++. Tenho 1 ano de experiência com backend e estou estudando front-end e baixo nível.
+Programo em Java com Spring e em C++. Tenho 1 ano de experiência com backend e estou estudando front-end.
 
 ## Stack
 - **Backend:** Java, Spring Boot
